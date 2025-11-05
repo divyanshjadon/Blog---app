@@ -1,0 +1,13 @@
+body{font-family:Arial,Helvetica,sans-serif;background:#f5f7fb;margin:0;padding:0;}
+.app{max-width:900px;margin:20px auto;background:#fff;padding:16px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,0.06);}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid #eee;}
+.nav .brand{font-weight:bold;cursor:pointer;}
+.nav .links button{margin-left:8px;padding:6px 10px;border-radius:6px;border:1px solid #ddd;background:#fff;cursor:pointer;}
+.container{padding:12px;}
+.post-card{padding:12px;border:1px solid #eee;border-radius:6px;margin-bottom:10px;cursor:pointer;}
+.meta{color:#666;font-size:12px;margin:6px 0;}
+input,textarea{width:100%;padding:8px;margin:6px 0;border:1px solid #ddd;border-radius:6px;}
+button{padding:8px 12px;border-radius:6px;border:none;background:#3b82f6;color:#fff;cursor:pointer;}
+.auth{max-width:420px;margin:20px auto;}
+.comment{border-top:1px solid #eee;padding:8px 0;}
+.add-comment{margin-top:8px;display:flex;gap:8px;}
